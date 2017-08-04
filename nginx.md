@@ -47,4 +47,11 @@ all 所有ip
       ...   
     }
 参考：[[http://www.jb51.net/article/71148.htm]]，[[http://www.jb51.net/article/62878.htm]]  
-     [[https://github.com/alibaba/tengine/issues/855]]
+     [[https://github.com/alibaba/tengine/issues/855]]     
+##  match   
+Also, note that:    
+    If a location is defined by a prefix string that ends with the slash character, and requests are processed by    
+    one of proxy_pass, fastcgi_pass, uwsgi_pass, scgi_pass, or memcached_pass, then in response to a request with   
+    URI equal to this string, but without the trailing slash, a permanent redirect with the code 301 will be   
+    returned to the requested URI with the slash appended.  
+参考：[[https://serverfault.com/questions/607615/using-trailing-slashes-in-nginx-configuration]]
